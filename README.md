@@ -66,3 +66,15 @@ official sources (incometaxindia.gov.in, incometax.gov.in) — trust the process
 ## License
 
 MIT — see `LICENSE`.
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `modules/` | Project directory |
+| `rules/` | Project directory |
+| `scripts/` | Project directory |
+| `tests/` | Automated tests |
+| `CHANGELOG.md` | Documentation or learning notes |
+| `CONTRIBUTING.md` | Documentation or learning notes |
+| `SKILL.md` | Documentation or learning notes |
